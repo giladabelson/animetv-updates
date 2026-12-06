@@ -1,11 +1,11 @@
 {
   "apk": {
-    "sha256": "318fa8a809dff10b84c09d88bd13fccbd491a65c8cb464dad882183bd4cc8f1f",
-    "url": "https://github.com/giladabelson/animetv-updates/releases/download/v2.11.0/anime-tv-2.11.0-tv.apk",
-    "versionCode": 15,
-    "versionName": "2.11.0"
+    "sha256": "29a4bf84145a976d93548b8c467f06638869c3e497b25fb8dc6e4fd10aa04c81",
+    "url": "https://github.com/giladabelson/animetv-updates/releases/download/v2.12.0/anime-tv-2.12.0-tv.apk",
+    "versionCode": 16,
+    "versionName": "2.12.0"
   },
   "note": "2.6.0 - focus fixes, typography cards, background artwork, saved-messages sync",
-  "seq": 22,
-  "sig": "cBkBnQ8QCnzst6KEM40KgnzUO6lCmpRkPBeG1ZmiXh3sg2YiYtsOaoftOgs1GJeYWh61cMtgmV4CKnHwbN+vIG7ldv0PbxjtSGdsUVuTqdR04pD99Gs3VYYgCyFvRWCrgIjcGUg+Z2IfR6iYtJATVug1WHYZdMzvSlvCF47Xw4DoKfgWl1lX5M0/auKCXc1kb6MrWiowh+SXjv+4QrekDc318ytdaB8B4jspdH55PI+1HpHnPOYfIvtyb5G0Pqv8gIPt8SVzKKsDUO7vHVG0G5h4E8Z/fpJ2WauwTz1+w3vkY/BMcmFYlyHEtvEVuvXogiH6D+FANh9AuNesnCsBQQ=="
+  "seq": 23,
+  "sig": "Ko3t0Iio2UD8y1YNGgr0HTlPdVhmNykB7RfbtDbak31Jlalyqqsf1mxU1S6RpKCkcy16sbFeWoDz3D+N50InUGUQ+Wg4d1764FOMHlHDQUqXVNYqB6L03nI8d+tWLSKz53XPBs2bgbaSIucyH64dh13svUG2pu3CqFU8wDpuZkTDOn95L8sJG+3OyS5ouDIQEUzn0Ety+A661Yx9p9+0GHYAR4yelm3lbGUWEEx+Qjn78xEnsh8gPwjbM9jfZYT3b/2bQr5NWsma89nsDvOuzz9/Z9iw1glpfPx3X8PtB5HyBUHnLplAaX/UWTqNxRhlf6wOoUWdaWV+s7iEK2U9pQ=="
 }
